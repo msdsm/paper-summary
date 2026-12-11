@@ -1,7 +1,6 @@
 # 論文まとめ
 - githubのmarkdownプレビューだと数式が崩壊してしまうため、pdf参照
 
-
 ## 論文
 - vision-basic
     - u-net : U-Net(Convolutional Networks for Biomedical Image Segmentation)
